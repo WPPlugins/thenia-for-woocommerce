@@ -1,0 +1,104 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Thenia for WooCommerce 1.1.1\n"
+"Language: el\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "Connect to Thenia"
+msgstr "Σύνδεση με Thenia"
+
+msgid "Connected"
+msgstr "Συνδεδεμένο"
+
+msgid "Connected to Thenia."
+msgstr "Συνδέθηκε με το Thenia."
+
+msgid "Disconnect"
+msgstr "Αποσύνδεση"
+
+msgid "Disconnect from Thenia? Nothing will be deleted in Thenia."
+msgstr "Αποσύνδεση από το Thenia; Δεν θα διαγραφεί τίποτα στο Thenia."
+
+msgid "Disconnected. Nothing was deleted in Thenia."
+msgstr "Αποσυνδέθηκε. Δεν διαγράφηκε τίποτα στο Thenia."
+
+msgid "Last signal"
+msgstr "Τελευταίο σήμα"
+
+msgid "Not allowed."
+msgstr "Δεν επιτρέπεται."
+
+msgid "Not connected"
+msgstr "Μη συνδεδεμένο"
+
+msgid "Open Thenia"
+msgstr "Άνοιγμα Thenia"
+
+msgid "Resync"
+msgstr "Επανασυγχρονισμός"
+
+msgid "Resync started."
+msgstr "Ο επανασυγχρονισμός ξεκίνησε."
+
+msgid "Status"
+msgstr "Κατάσταση"
+
+msgid "Store #%d"
+msgstr "Κατάστημα #%d"
+
+msgid "The connection expired. Please try again."
+msgstr "Η σύνδεση έληξε. Δοκίμασε ξανά."
+
+msgid "The WooCommerce keys could not be created or verified."
+msgstr "Δεν ήταν δυνατή η δημιουργία ή η επιβεβαίωση των κλειδιών WooCommerce."
+
+msgid "Thenia did not confirm the connection. Please try again."
+msgstr "Το Thenia δεν επιβεβαίωσε τη σύνδεση. Δοκιμάστε ξανά."
+
+msgid "Thenia for WooCommerce needs WooCommerce to be active."
+msgstr "Το Thenia for WooCommerce χρειάζεται ενεργό WooCommerce."
+
+msgid "Version"
+msgstr "Έκδοση"
+
+msgid "First name"
+msgstr "Όνομα"
+
+msgid "Email"
+msgstr "Email"
+
+msgid "Close"
+msgstr "Κλείσιμο"
+
+msgid "Something went wrong. Please try again."
+msgstr "Κάτι πήγε στραβά. Δοκίμασε ξανά."
+
+msgid "Thank you! Check your inbox shortly for your discount code."
+msgstr "Ευχαριστούμε! Έλεγξε σύντομα το email σου για τον κωδικό έκπτωσης."
+
+msgid "Thank you!"
+msgstr "Ευχαριστούμε!"
+
+msgid "This welcome coupon is for your first order only — it looks like you have ordered from us before."
+msgstr "Αυτό το κουπόνι καλωσορίσματος ισχύει μόνο για την πρώτη παραγγελία. Φαίνεται ότι έχεις ήδη παραγγείλει από εμάς."
+
+msgid "One more step: connect your store to Thenia."
+msgstr "Ένα βήμα ακόμα: σύνδεσε το κατάστημα σου με το Thenia."
+
+msgid "Connect your store"
+msgstr "Σύνδεσε το κατάστημα σου"
+
+msgid "Thenia holds no data for this email address."
+msgstr "Το Thenia δεν έχει δεδομένα για αυτό το email."
+
+msgid "Thenia: the customer's data was erased. Only an anonymous code is kept to prevent further emails from this store."
+msgstr "Thenia: τα δεδομένα του πελάτη διαγράφηκαν. Διατηρείται μόνο ένας ανώνυμος κωδικός, ώστε να μη λαμβάνει ξανά email από το κατάστημα."
+
+msgid "Could not connect to Thenia. Try again in a few minutes or erase the customer’s data in Thenia (Settings → Privacy & data)."
+msgstr "Δεν ήταν δυνατή η σύνδεση με το Thenia. Δοκίμασε ξανά σε λίγα λεπτά ή διέγραψε τα δεδομένα του πελάτη από το Thenia (Ρυθμίσεις → Απόρρητο & δεδομένα)."
+
+msgid "Could not connect to Thenia. Try again in a few minutes or export the customer’s data in Thenia (Settings → Privacy & data)."
+msgstr "Δεν ήταν δυνατή η σύνδεση με το Thenia. Δοκίμασε ξανά σε λίγα λεπτά ή εξήγαγε τα δεδομένα του πελάτη από το Thenia (Ρυθμίσεις → Απόρρητο & δεδομένα)."
